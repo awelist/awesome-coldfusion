@@ -1,41 +1,66 @@
-doc "Awesome Name" {
+doc "Awesome ColdFusion" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of awesome ColdFusion resources and tips for developers.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Documentation" {
+    | - [Adobe ColdFusion Documentation](https://helpx.adobe.com/coldfusion/home.html) - The official documentation provided by Adobe for ColdFusion.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Frameworks and Libraries" {
+    | - [ColdBox](https://www.coldbox.org/) - A conventions-based MVC framework for ColdFusion.
+    | - [FW/1](https://github.com/framework-one/fw1) - A lightweight MVC framework for ColdFusion.
+    | - [CFCouchbase](https://github.com/tmercer/cfcouchbase) - A ColdFusion wrapper for Couchbase NoSQL database.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Tools and Editors" {
+    | - [Adobe ColdFusion Builder](https://www.adobe.com/products/coldfusion-builder.html) - An IDE specifically designed for ColdFusion development.
+    | - [VS Code ColdFusion Extension](https://marketplace.visualstudio.com/items?itemName=KamasamaK.vscode-coldfusion) - Visual Studio Code extension for ColdFusion development.
+  }
+
+  section "Blogs and Websites" {
+    | - [ColdFusion Blog](https://coldfusion.adobe.com/blog/) - Official ColdFusion blog with articles, tutorials, and news.
+    | - [FusionReactor Blog](https://www.fusion-reactor.com/blog/) - Blog focused on ColdFusion application performance monitoring and debugging.
+    | - [CFML News](https://cfmlnews.com/) - A curated collection of news and articles related to ColdFusion.
+  }
+
+  section "Community and Forums" {
+    | - [CFML Slack](https://cfml-slack.herokuapp.com/) - Join the ColdFusion community on Slack for discussions and support.
+    | - [CFML Discord](https://discord.gg/Vu4sehDgER) - Another community-driven Discord server for ColdFusion developers.
+    | - [Stack Overflow - ColdFusion](https://stackoverflow.com/questions/tagged/coldfusion) - Questions and answers related to ColdFusion programming on Stack Overflow.
+  }
+
+  section "YouTube Channels" {
+    | - [Adobe ColdFusion](https://www.youtube.com/c/adobecoldfusion) - Official YouTube channel for Adobe ColdFusion.
+    | - [ColdFusion Developer](https://www.youtube.com/c/ColdFusionDeveloper) - YouTube channel featuring tutorials and tips for ColdFusion developers.
+    | - [Modernize or Die](https://www.youtube.com/c/modernizeordie) - Webinars and videos focused on modernizing ColdFusion applications.
+  }
+
+  section "Twitter Accounts" {
+    | - [ColdFusion](https://twitter.com/ColdFusion) - Official ColdFusion Twitter account.
+    | - [CFML News](https://twitter.com/CFML_News) - Twitter account sharing news and updates about ColdFusion.
+  }
+
+  section "GitHub Repositories" {
+    | - [cfdocs](https://github.com/foundeo/cfdocs) - Repository containing the CFML documentation in a structured and searchable format.
+    | - [cfml-ci-tools](https://github.com/mjclemente/cfml-ci-tools) - A collection of tools and scripts for Continuous Integration with ColdFusion projects.
+    | - [ColdFusion-UI-the-Right-Way](https://github.com/cfjedimaster/ColdFusion-UI-the-Right-Way) - Best practices and guidelines for building UIs in ColdFusion.
+  }
+
+  section "Books" {
+    | - [ColdFusion 9 Developer Tutorial](https://www.amazon.com/ColdFusion-Developer-Tutorial-David-Medlock/dp/032166034X) by David Medlock, Jeffry Houser, and Matthew Boles.
+    | - [Adobe ColdFusion Web Application Construction Kit](https://www.amazon.com/Adobe-ColdFusion-Application-Construction-Kit/dp/0321890494) by Ben Forta.
   }
 
   section "Contribute" {
@@ -45,17 +70,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
